@@ -60,6 +60,7 @@ I am an **Open-Source Contributor at GirlScript Summer of Code**(GSSoC), buildin
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
 ![WSL](https://img.shields.io/badge/WSL-0A97D9?style=for-the-badge&logo=windows-subsystem-for-linux&logoColor=white)
+![Arch Linux](https://img.shields.io/badge/Arch%20Linux-7B2CBF?style=for-the-badge&logo=archlinux&logoColor=white)
 
 ---
 
